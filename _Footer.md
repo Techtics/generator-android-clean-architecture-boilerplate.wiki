@@ -1,0 +1,2 @@
+- [Blog](https://medium.com/techtics/android-clean-architecture-boilerplate-code-generator-79a450941ec8) 
+- [Installation Guide](https://www.youtube.com/watch?v=ti0Fwpm1F9Y&t=4s)
